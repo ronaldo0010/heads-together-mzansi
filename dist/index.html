@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f0ff">
+  <meta name="description" content="Four friends. One phone. A whole lot of questionable clues. Play a free forehead guessing party game.">
+  <title>Heads Together — Four friends, one phone</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="decks.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="header">
+    <a class="brand" href="./" aria-label="Heads Together home"><span class="brand-icon">h<span>t</span></span>heads together<span class="brand-dot">✳</span></a>
+    <button class="text-button" id="help-button">How to play <span aria-hidden="true">?</span></button>
+  </header>
+  <main id="app"></main>
+  <dialog id="help">
+    <div class="dialog-top"><span class="eyebrow">THE RULES ARE SIMPLE</span><button class="icon-button" id="close-help" aria-label="Close instructions">×</button></div>
+    <h2>One guesses.<br>Three get creative.</h2>
+    <ol class="rules">
+      <li><span>1</span><div><strong>Get your four together.</strong><p>Play in the same room, sharing one phone. Enter your names and pick a deck.</p></div></li>
+      <li><span>2</span><div><strong>Phone up. Eyes off.</strong><p>The guesser holds the screen at their forehead, facing the other three players. They describe or act out the word without saying it.</p></div></li>
+      <li><span>3</span><div><strong>Guess, laugh, repeat.</strong><p>A friend taps Got it or Pass. Optional tilt controls work on supported phones: screen toward the floor for correct, toward the sky to pass.</p></div></li>
+      <li><span>4</span><div><strong>Pass the phone.</strong><p>Each correct guess earns the guesser one point. Everyone gets an equal number of turns. Highest score wins; ties share the crown.</p></div></li>
+    </ol>
+    <p class="muted">Keyboard: right arrow = correct · left arrow = pass · space = pause. No singing required in any deck.</p>
+    <button class="primary wide" id="help-done">Let's play</button>
+  </dialog>
+  <div class="toast" role="status" id="toast"></div>
+</body>
+</html>
